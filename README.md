@@ -7,7 +7,7 @@ Give an old laptop a second life with lightweight Linux. A free, plain-language 
 ## Quick start
 
 ```
-git clone https://github.com/YOUR-USERNAME/legacy-laptop-resurrection-kit.git
+git clone https://github.com/melkifer/legacy-laptop-resurrection-kit.git
 cd legacy-laptop-resurrection-kit
 
 ./scripts/resurrect.sh check                 # read-only report, changes nothing
