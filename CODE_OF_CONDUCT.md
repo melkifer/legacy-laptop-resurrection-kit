@@ -5,4 +5,6 @@
 3. Be kind and assume good intent. Disagree with ideas, not with people.
 4. No harassment, hate or personal attacks. Maintainers may remove such comments and block repeat offenders.
 
-<!--melkifer.dev@proton.me https://github.com/melkifer -->
+## Reporting
+
+To report a problem, email melkifer.dev@proton.me or contact the maintainer through their GitHub profile: https://github.com/melkifer

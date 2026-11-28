@@ -51,7 +51,7 @@ Every command accepts `--dry-run` and `--yes`. Everything the script changes is 
 
 Everything here is free. If it saved you time, you can say thanks with Pay-What-You-Want or a coffee. Supporters get no extra features.
 
-<!-- https://buymeacoffee.com/melkifer -->
+[Buy me a coffee](https://buymeacoffee.com/melkifer)
 
 ## License
 
