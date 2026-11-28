@@ -1,0 +1,22 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Syntax check
+        run: bash -n scripts/resurrect.sh && bash -n tests/run-tests.sh
+      - name: ShellCheck (errors only, informational)
+        continue-on-error: true
+        run: shellcheck --severity=error scripts/resurrect.sh tests/run-tests.sh
+      - name: Run the test suite (fake hardware, changes nothing)
+        run: bash tests/run-tests.sh

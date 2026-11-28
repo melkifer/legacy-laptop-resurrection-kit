@@ -1,0 +1,37 @@
+# Profile template for the Legacy Laptop Resurrection Kit.
+#
+# To add a laptop:
+#   1. Copy this file to  profiles/<vendor>-<model>.conf   (the .conf ending is what activates it)
+#   2. Fill in the fields below.
+#   3. Only set STATUS to "community-tested" after you really ran the script on that laptop
+#      and the result was good. Be honest: an untested profile misleads the next person.
+#
+# FORMAT RULES (the script is strict on purpose, for safety):
+#   - One setting per line:  KEY="value"
+#   - Values must be inside double quotes and cannot contain double quotes.
+#   - Lines starting with # are comments.
+#   - NAME, STATUS, TESTED_ON and NOTES are shown to users. For safety only letters, digits, spaces
+#     and  . _ ( ) + , -  are kept; anything else (for example ; : ' ! ) is silently dropped.
+
+NAME="Example Vendor Model 1234"
+
+# draft | community-tested | maintainer-tested
+STATUS="draft"
+
+# The script matches these (case-insensitive, substring) against your computer's
+# own hardware info. To see yours, run:
+#     cat /sys/class/dmi/id/sys_vendor
+#     cat /sys/class/dmi/id/product_name /sys/class/dmi/id/product_version
+MATCH_VENDOR="Example Vendor"
+MATCH_PRODUCT="Model 1234"
+
+# What you actually tested, so others can judge whether it applies to them.
+TESTED_ON="Debian 12, kernel 6.1, BIOS 1.23, tested 2026-11"
+NOTES="Short, honest remarks. For example, fan stays quiet. Wi-Fi power saving caused drops so it is disabled."
+
+# Extra TLP settings (optional, repeat the TLP line for each one).
+# Only these setting families are accepted: CPU_, PLATFORM_PROFILE_, PCIE_ASPM_,
+# RUNTIME_PM_, WIFI_PWR_, SATA_LINKPWR_, USB_AUTOSUSPEND
+# Values may only contain letters, digits and  _ . : + -
+TLP="CPU_BOOST_ON_BAT=0"
+TLP="WIFI_PWR_ON_BAT=off"

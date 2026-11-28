@@ -1,0 +1,12 @@
+# editor and system leftovers
+*~
+*.swp
+.DS_Store
+# test and build leftovers
+*.log
+*.tar.gz
+tmp/
+# secrets must never be committed
+.env
+*.pem
+*.key
